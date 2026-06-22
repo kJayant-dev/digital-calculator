@@ -1,0 +1,103 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Body Styling */
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+}
+
+/* Calculator Container */
+.cont{
+    background-color: #111;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0px 0px 25px rgba(0,0,0,0.8);
+
+    width: 350px;
+}
+
+/* Input Box */
+#inputBox{
+    width: 100%;
+    height: 80px;
+
+    border: none;
+    outline: none;
+
+    border-radius: 15px;
+
+    padding: 15px;
+
+    font-size: 2.5rem;
+
+    text-align: right;
+
+    background-color: #222;
+
+    color: white;
+
+    margin-bottom: 20px;
+
+    box-shadow: inset 5px 5px 10px rgba(0,0,0,0.5),
+                inset -5px -5px 10px rgba(255,255,255,0.05);
+}
+
+/* Button Rows */
+.cont2 div{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+/* Buttons */
+button{
+    width: 70px;
+    height: 70px;
+
+    border: none;
+    border-radius: 15px;
+
+    font-size: 1.8rem;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    background-color: #333;
+    color: white;
+
+    transition: 0.2s ease;
+
+    box-shadow: 5px 5px 10px rgba(0,0,0,0.5),
+                -2px -2px 5px rgba(255,255,255,0.05);
+}
+
+/* Hover Effect */
+button:hover{
+    background-color: #555;
+    transform: scale(1.05);
+}
+
+/* Click Effect */
+button:active{
+    transform: scale(0.95);
+}
+
+/* Operator Buttons */
+button:nth-child(4){
+    background-color: orange;
+    color: white;
+}
+
+/* Equal Button */
+button:last-child{
+    background-color: #00b894;
+}
